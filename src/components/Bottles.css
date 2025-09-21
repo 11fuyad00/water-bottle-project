@@ -1,0 +1,19 @@
+.bottle-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.container h3{
+  text-align: center;
+  
+}
+.bottles-p{
+  
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  width: 300px;
+  transform: translateX(650px);
+  background-color: crimson;
+  border-radius: 15px;
+}

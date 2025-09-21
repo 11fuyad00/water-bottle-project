@@ -1,0 +1,10 @@
+.card{
+  border: 4px solid mediumvioletred;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px;
+  text-align: center;
+}
+.bottle img{
+width: 300px;
+}
